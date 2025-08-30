@@ -1,0 +1,11 @@
+numpy
+pandas 
+Tensorflow
+Pytorch
+cv2
+
+PIL
+tqdm
+skimage
+scikit-learn
+matplotlib
